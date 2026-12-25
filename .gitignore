@@ -1,0 +1,12 @@
+# Local reference clone of upstream WinRust (not part of this project)
+/WinRust-source/
+/backups/
+
+# Dependencies and build logs
+opencode-status-plugin/node_modules/
+*.log
+
+# Local secrets/configuration (never commit)
+.env
+*.ini
+remotes.json
